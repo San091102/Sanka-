@@ -1,0 +1,28 @@
+print < Hello
+print < (Hello World)
+print < "Hello /( World /)"
+
+let x = 10
+if (x > 5):
+    print < (x is greater than 5)
+elif (x == 5):
+    print < (x equals 5)
+else:
+    print < (x is small)
+
+loop (i = 0; i < 3; i++):
+    print < (loop i)
+
+func add(a, b):
+    return a + b
+
+print < (sum is)
+print < add(2, 3)
+
+switch (x):
+    case 10:
+        print < (ten)
+    case 5:
+        print < (five)
+    default:
+        print < (other)
